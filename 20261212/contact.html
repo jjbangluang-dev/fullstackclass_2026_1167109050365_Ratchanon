@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ติดต่อ</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <nav class="navbar">
+            <a href="index.html">ประวัติส่วนตัว</a>
+            <a href="contact.html" class="active">ติดต่อฉัน</a>
+        </nav>
+
+        <section class="card">
+            <div class="form-header">
+                <h2>ส่งข้อความติดต่อ</h2>
+                <p class="muted">ติดต่อ รัชชานนท์ บางหลวง (jj.bangluang@gmail.com)</p>
+            </div>
+
+            <div class="form-group">
+                <label for="senderName">ชื่อ-นามสกุล</label>
+                <input type="text" id="senderName" placeholder="กรอกชื่อของคุณ">
+            </div>
+
+            <div class="form-group">
+                <label for="senderEmail">อีเมลติดต่อกลับ</label>
+                <input type="email" id="senderEmail" placeholder="กรอกอีเมลของคุณ">
+            </div>
+
+            <div class="form-group">
+                <label for="senderMessage">ข้อความ</label>
+                <textarea id="senderMessage" rows="5" placeholder="พิมพ์ข้อความที่ต้องการส่ง..."></textarea>
+            </div>
+
+            <p id="statusMessage" class="error-text"></p>
+
+            <button class="btn-primary" onclick="validateForm()">ส่งข้อความ</button>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
