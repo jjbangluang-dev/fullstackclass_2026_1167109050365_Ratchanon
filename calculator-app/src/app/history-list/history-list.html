@@ -1,0 +1,10 @@
+<div class="history-container">
+  <h3>ประวัติการคำนวณ</h3>
+  <ul>
+    @for (item of items(); track $index) {
+      <li>{{ item }}</li>
+    } @empty {
+      <li class="empty">ยังไม่มีประวัติการคำนวณ</li>
+    }
+  </ul>
+</div>

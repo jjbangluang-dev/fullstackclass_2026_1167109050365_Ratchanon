@@ -1,0 +1,32 @@
+<main class="calculator-app">
+  <h2>โปรแกรมเครื่องคิดเลข</h2>
+
+  <div class="input-group">
+    <input
+      type="text"
+      placeholder="ตัวแปรที่ 1"
+      [ngModel]="num1()"
+      (ngModelChange)="num1.set($event)"
+    />
+    <input
+      type="text"
+      class="operator-input"
+      placeholder="+, -, *, /"
+      [ngModel]="operator()"
+      (ngModelChange)="operator.set($event)"
+    />
+    <input
+      type="text"
+      placeholder="ตัวแปรที่ 2"
+      [ngModel]="num2()"
+      (ngModelChange)="num2.set($event)"
+    />
+    <button (click)="calculate()">คำนวณ</button>
+  </div>
+
+  @if (errorMessage()) {
+    <p class="error">{{ errorMessage() }}</p>
+  }
+
+  <app-history-list [items]="history()" />
+</main>
